@@ -16,7 +16,10 @@ image = { version = "0.25", default-features = false, features = ["jpeg", "png"]
 rfd = { version = "0.18", default-features = false }
 # FemtoVG redraws the complete window after Windows discards an occluded
 # surface. Keep the software renderer available if OpenGL cannot start.
-slint = { version = "1.18", default-features = false, features = [
+# Held at 1.18: 1.19 stops falling back to other fonts on Windows, and every
+# mark Segoe UI lacks (the settings gear, the saved tick) shows as
+# an empty box (seen with 1.19.1, December 2026).
+slint = { version = "~1.18", default-features = false, features = [
     "std",
     "backend-winit",
     "renderer-femtovg",
@@ -33,7 +36,7 @@ wasapi = "0.24"
 windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
 
 [build-dependencies]
-slint-build = "1.18"
+slint-build = "~1.18"
 winresource = "0.1"
 
 # Installer: `cargo packager --release -p resona` (cargo-packager, NSIS).

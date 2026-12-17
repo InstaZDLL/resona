@@ -4484,6 +4484,7 @@ DEALINGS IN THE SOFTWARE.
 ## MIT License
 
 Used by:
+- [keyboard-types 0.7.0](https://github.com/pyfisch/keyboard-types)
 - [keyboard-types 0.8.3](https://github.com/rust-windowing/keyboard-types)
 
 ```
@@ -5782,10 +5783,10 @@ Used by:
 - [annotate-snippets 0.12.18](https://github.com/rust-lang/annotate-snippets-rs)
 - [anstyle 1.0.14](https://github.com/rust-cli/anstyle.git)
 - [serde_spanned 1.1.3](https://github.com/toml-rs/toml)
-- [toml 1.2.2+spec-1.1.0](https://github.com/toml-rs/toml)
+- [toml 1.2.3+spec-1.1.0](https://github.com/toml-rs/toml)
 - [toml_datetime 1.1.3+spec-1.1.0](https://github.com/toml-rs/toml)
 - [toml_edit 0.25.20+spec-1.1.0](https://github.com/toml-rs/toml)
-- [toml_parser 1.1.6+spec-1.1.0](https://github.com/toml-rs/toml)
+- [toml_parser 1.1.7+spec-1.1.0](https://github.com/toml-rs/toml)
 - [toml_writer 1.2.0+spec-1.1.0](https://github.com/toml-rs/toml)
 
 ```
@@ -5948,8 +5949,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## MIT License
 
 Used by:
-- [resvg 0.49.0](https://github.com/linebender/resvg)
-- [usvg 0.49.0](https://github.com/linebender/resvg)
+- [resvg 0.48.1](https://github.com/linebender/resvg)
+- [usvg 0.48.1](https://github.com/linebender/resvg)
 
 ```
 Copyright 2017 the Resvg Authors
@@ -5984,8 +5985,8 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 - [parlance 0.1.1](https://github.com/linebender/parley)
-- [parley 0.12.0](https://github.com/linebender/parley)
-- [parley_data 0.12.0](https://github.com/linebender/parley)
+- [parley 0.11.1](https://github.com/linebender/parley)
+- [parley_data 0.11.1](https://github.com/linebender/parley)
 
 ```
 Copyright 2020 the Parley Authors
@@ -6019,43 +6020,7 @@ DEALINGS IN THE SOFTWARE.
 ## MIT License
 
 Used by:
-- [parley_emoji 0.12.0](https://github.com/linebender/parley)
-
-```
-Copyright 2020 the Parley Authors
-Copyright (c) 2026 Christian Hansen <chansen@cpan.org>
-<https://github.com/chansen/c-emoji>
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-```
-
-## MIT License
-
-Used by:
-- [femtovg 0.28.0](https://github.com/femtovg/femtovg)
+- [femtovg 0.27.0](https://github.com/femtovg/femtovg)
 
 ```
 Copyright 2021 Developers of the femtovg project
@@ -6117,44 +6082,10 @@ SOFTWARE.
 ## MIT License
 
 Used by:
-- [fontique 0.12.0](https://github.com/linebender/parley)
+- [fontique 0.11.1](https://github.com/linebender/parley)
 
 ```
 Copyright 2024 the Parley Authors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-```
-
-## MIT License
-
-Used by:
-- [parley_engine 0.12.0](https://github.com/linebender/parley)
-
-```
-Copyright 2025 the Parley Authors
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -6568,6 +6499,7 @@ SOFTWARE.
 ## MIT License
 
 Used by:
+- [muda 0.19.3](https://github.com/tauri-apps/muda)
 - [muda 0.21.2](https://github.com/tauri-apps/muda)
 - [tray-icon 0.26.1](https://github.com/tauri-apps/tray-icon)
 
@@ -6640,7 +6572,7 @@ Used by:
 - [lyon_geom 1.0.20](https://github.com/nical/lyon)
 - [lyon_path 1.0.19](https://github.com/nical/lyon)
 - [ogg_pager 0.8.0](https://github.com/Serial-ATA/lofty-rs)
-- [taffy 0.15.1](https://github.com/DioxusLabs/taffy)
+- [taffy 0.10.1](https://github.com/DioxusLabs/taffy)
 - [windows-collections 0.3.2](https://github.com/microsoft/windows-rs)
 - [windows-core 0.62.2](https://github.com/microsoft/windows-rs)
 - [windows-future 0.3.2](https://github.com/microsoft/windows-rs)
@@ -7337,7 +7269,7 @@ THE SOFTWARE.
 ## MIT License
 
 Used by:
-- [sysinfo 0.40.4](https://github.com/GuillaumeGomez/sysinfo)
+- [sysinfo 0.40.5](https://github.com/GuillaumeGomez/sysinfo)
 
 ```
 The MIT License (MIT)

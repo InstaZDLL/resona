@@ -88,6 +88,9 @@ component TrackLine inherits Rectangle {
         Text {
             width: 16px;
             vertical-alignment: center;
+            // Segoe UI has none of these marks: the fallback font drew ✔ as a
+            // purple emoji, ignoring the colour, and ✘ as an empty box.
+            font-family: "Segoe UI Symbol";
             text: root.track.state == TrackState.waiting ? "○"
                 : root.track.state == TrackState.recording ? "●"
                 : root.track.state == TrackState.saved ? "✔"
