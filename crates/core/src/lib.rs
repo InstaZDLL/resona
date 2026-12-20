@@ -7,6 +7,7 @@ pub mod analysis;
 pub mod encode;
 pub mod error;
 pub mod format;
+mod http;
 pub mod metadata;
 pub mod problem;
 pub mod provider;

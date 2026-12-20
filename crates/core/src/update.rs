@@ -30,7 +30,7 @@ struct LatestRelease {
 /// The latest release if it is newer than `current` (`CARGO_PKG_VERSION`).
 /// `Ok(None)` when up to date or when the repository has no release yet.
 pub fn newer_release(current: &str) -> Result<Option<Release>, String> {
-    let client = reqwest::blocking::Client::builder()
+    let client = crate::http::client_builder()
         .timeout(TIMEOUT)
         .user_agent(concat!("Resona/", env!("CARGO_PKG_VERSION")))
         .build()

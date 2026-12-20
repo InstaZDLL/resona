@@ -88,7 +88,7 @@ pub struct LyricsClient {
 impl LyricsClient {
     pub fn new() -> reqwest::Result<Self> {
         Ok(Self {
-            http: reqwest::blocking::Client::builder()
+            http: crate::http::client_builder()
                 .user_agent(USER_AGENT)
                 .timeout(TIMEOUT)
                 .build()?,

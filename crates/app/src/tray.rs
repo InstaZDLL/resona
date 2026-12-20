@@ -3,6 +3,8 @@
 //!
 //! Its menu is native (not Slint), so its few strings are translated here.
 
+use std::sync::Arc;
+
 use resona_core::settings::Language;
 use slint::{ComponentHandle, Weak};
 use tray_icon::menu::{Menu, MenuEvent, MenuItem, PredefinedMenuItem};
@@ -38,7 +40,7 @@ impl Tray {
         let (show_id, toggle_id, quit_id) =
             (show.id().clone(), toggle.id().clone(), quit.id().clone());
         let menu_window = window.clone();
-        MenuEvent::set_event_handler(Some(move |event: MenuEvent| {
+        MenuEvent::set_event_handler(Some(Arc::new(move |event: MenuEvent| {
             let id = event.id;
             if id == quit_id {
                 let _ = slint::quit_event_loop();
@@ -47,7 +49,7 @@ impl Tray {
             } else if id == show_id {
                 let _ = menu_window.upgrade_in_event_loop(|w| bring_back(&w));
             }
-        }));
+        })));
         let click_window = window.clone();
         TrayIconEvent::set_event_handler(Some(move |event: TrayIconEvent| {
             let left_up = matches!(
