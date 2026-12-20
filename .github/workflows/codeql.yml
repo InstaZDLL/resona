@@ -1,6 +1,6 @@
 # CodeQL security analysis of the Rust code and of these workflows. Runs on
-# pushes, pull requests and weekly, and gates every release (release.yml
-# calls it and builds only if it passes).
+# pushes to main, pull requests and weekly. A release does not run it
+# again: the tagged commit was analysed on main.
 #
 # The repository is private: GitHub only accepts the results (Security tab)
 # with GitHub Code Security enabled. So the job does not rely on the
@@ -15,7 +15,6 @@ on:
   pull_request:
   schedule:
     - cron: "34 7 * * 4"
-  workflow_call:
 
 permissions:
   contents: read
