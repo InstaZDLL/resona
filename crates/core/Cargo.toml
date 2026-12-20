@@ -19,7 +19,7 @@ mp3lame-encoder = "0.3.0"
 # aws-lc-rs compiles a C library (AWS-LC) with the MSVC toolchain, without
 # CMake; the assembly comes prebuilt in the crate, without NASM.
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls-webpki-roots-no-provider"] }
-rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs", "prefer-post-quantum", "std", "tls12"] }
+rustls = { version = "0.23.49", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.151"
 thiserror = "2.0.21"
